@@ -34,6 +34,10 @@ Projects are divided into three tiers based on the knowledge and experience requ
 | [Loading Screen](https://www.freecodecamp.org/news/how-to-build-a-delightful-loading-screen-in-5-minutes-847991da509f) | A simple Loading Screen | JavaScript | 🟢 |
 | [Snake Game](https://www.freecodecamp.org/news/think-like-a-programmer-how-to-build-snake-using-only-javascript-html-and-css-7b1479c3339e/) | A snake game in the browser | HTML, CSS | 🟢 |
 | [Rock Paper Scissors](https://www.youtube.com/watch?v=n1_vHArDBRA) | Rock, paper, scissors game on browser | JavaScript | 🟢 |
+| [Web Server from Scratch](https://build-your-own.org/webserver/) | An HTTP server on raw TCP sockets, no framework | JavaScript, Node.js | 🟡 |
+| [Build your own React](https://pomb.us/build-your-own-react/) | Recreate React's core: elements, fibers, reconciliation, hooks | JavaScript | 🟡 |
+| [Static Site Generator](https://www.webdevdrops.com/en/build-static-site-generator-nodejs-8969ebe34b22/) | Turn Markdown + templates into HTML in 40 lines | JavaScript, Node.js | 🟢 |
+| [Minipack](https://github.com/ronami/minipack) | Build a module bundler to learn how Webpack works | JavaScript | 🟡 |
 
 ---
 
@@ -44,6 +48,19 @@ Projects are divided into three tiers based on the knowledge and experience requ
 | [PDF Audio](https://www.youtube.com/watch?v=Flm2YHEFd5A) | Convert a PDF to audio | Python | 🟢 |
 | [Face Recognition](https://www.youtube.com/watch?v=sz25xxF_AVE) | Face Recognition + Attendance System | OpenCV | 🟡 |
 | [File Organisation](https://www.youtube.com/playlist?list=PLPhE4fjrl6dlsHysF_FYmq8iFNZZ8EPVi) | File Organisation | Python, OS, Shutil | 🟢 |
+| [Simple Interpreter](https://ruslanspivak.com/lsbasi-part1/) | Build a lexer, parser and interpreter for a small language | Python | 🟡 |
+| [ugit](https://www.leshenko.net/p/ugit/) | Reimplement git's object model, commits, trees and refs | Python | 🟡 |
+| [Miniature Redis](http://charlesleifer.com/blog/building-a-simple-redis-server-with-python/) | A working Redis-like key-value server and RESP protocol | Python | 🟡 |
+| [Neural Network in 11 Lines](https://iamtrask.github.io/2015/07/12/basic-python-network/) | Backpropagation from scratch, no libraries | Python | 🟢 |
+
+---
+
+### Low-Level Systems
+
+| Link | Description | Tech Stack | Difficulty |
+| ---- | ----------- | ---------- | ---------- |
+| [Text Editor (kilo)](https://viewsourcecode.org/snaptoken/kilo/) | A terminal text editor with syntax highlighting and search | C | 🟡 |
+| [Write a Shell](https://brennan.io/2015/01/16/write-a-shell-in-c/) | Shell with fork/exec, pipes, redirection and built-ins | C | 🟡 |
 
 ---
 
@@ -70,6 +87,7 @@ Projects are divided into three tiers based on the knowledge and experience requ
 | Link | Description |
 | ---- | ----------- |
 | [SQL Zoo](https://sqlzoo.net/wiki/SQL_Tutorial) | Tutorials: Learn SQL step by step |
+| [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) | Source of the from-scratch guides above |
 
 ---
 
